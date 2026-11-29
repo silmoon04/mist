@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "status": "online",
-  "api_origin": "https://years-rugby-encryption-hugh.trycloudflare.com",
-  "updated_at": "2026-11-28T17:48:27Z",
-  "last_seen_at": "2026-11-28T17:48:27Z"
+  "status": "offline",
+  "api_origin": null,
+  "updated_at": "2026-11-29T16:14:03Z",
+  "last_seen_at": "2026-11-29T16:13:54Z"
 }
