@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "status": "online",
-  "api_origin": "https://chat-turns-creation-chance.trycloudflare.com",
-  "updated_at": "2026-11-29T16:43:37Z",
-  "last_seen_at": "2026-11-29T16:43:37Z"
+  "status": "offline",
+  "api_origin": null,
+  "updated_at": "2026-11-30T11:34:52Z",
+  "last_seen_at": null
 }
