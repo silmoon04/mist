@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "status": "online",
-  "api_origin": "https://defines-headquarters-favour-performance.trycloudflare.com",
-  "updated_at": "2026-12-02T19:16:02Z",
-  "last_seen_at": "2026-12-02T19:16:02Z"
+  "status": "offline",
+  "api_origin": null,
+  "updated_at": "2026-12-02T23:45:12Z",
+  "last_seen_at": null
 }
