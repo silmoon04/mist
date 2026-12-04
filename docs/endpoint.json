@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "status": "online",
-  "api_origin": "https://scoring-johnny-release-parent.trycloudflare.com",
-  "updated_at": "2026-12-04T18:49:24Z",
-  "last_seen_at": "2026-12-04T18:49:24Z"
+  "status": "offline",
+  "api_origin": null,
+  "updated_at": "2026-12-04T22:07:54Z",
+  "last_seen_at": "2026-12-04T22:07:52Z"
 }
