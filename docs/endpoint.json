@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "status": "online",
-  "api_origin": "https://burning-writing-term-graduation.trycloudflare.com",
-  "updated_at": "2026-12-05T15:25:52Z",
-  "last_seen_at": "2026-12-05T15:25:52Z"
+  "status": "offline",
+  "api_origin": null,
+  "updated_at": "2026-12-06T19:59:21Z",
+  "last_seen_at": null
 }
