@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "status": "online",
-  "api_origin": "https://corrected-calculate-sewing-surfing.trycloudflare.com",
-  "updated_at": "2026-12-07T18:11:28Z",
-  "last_seen_at": "2026-12-07T18:11:28Z"
+  "status": "offline",
+  "api_origin": null,
+  "updated_at": "2026-12-07T18:50:10Z",
+  "last_seen_at": null
 }
