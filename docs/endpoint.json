@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "status": "online",
-  "api_origin": "https://converted-kyle-thursday-app.trycloudflare.com",
-  "updated_at": "2026-12-07T21:07:30Z",
-  "last_seen_at": "2026-12-07T21:07:30Z"
+  "status": "offline",
+  "api_origin": null,
+  "updated_at": "2026-12-07T22:22:20Z",
+  "last_seen_at": null
 }
