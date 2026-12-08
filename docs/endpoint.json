@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "status": "online",
-  "api_origin": "https://street-recognised-aaa-theater.trycloudflare.com",
-  "updated_at": "2026-12-08T22:28:09Z",
-  "last_seen_at": "2026-12-08T22:28:09Z"
+  "status": "offline",
+  "api_origin": null,
+  "updated_at": "2026-12-08T22:34:09Z",
+  "last_seen_at": null
 }
