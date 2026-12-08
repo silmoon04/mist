@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "status": "online",
-  "api_origin": "https://merry-fat-temporal-affiliated.trycloudflare.com",
-  "updated_at": "2026-12-07T22:25:08Z",
-  "last_seen_at": "2026-12-07T22:25:08Z"
+  "status": "offline",
+  "api_origin": null,
+  "updated_at": "2026-12-08T16:51:00Z",
+  "last_seen_at": null
 }
