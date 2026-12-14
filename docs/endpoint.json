@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "status": "online",
-  "api_origin": "https://threshold-pgp-anyone-retailers.trycloudflare.com",
-  "updated_at": "2026-12-11T16:32:20Z",
-  "last_seen_at": "2026-12-11T16:32:20Z"
+  "status": "offline",
+  "api_origin": null,
+  "updated_at": "2026-12-14T00:14:06Z",
+  "last_seen_at": "2026-12-14T00:14:00Z"
 }
