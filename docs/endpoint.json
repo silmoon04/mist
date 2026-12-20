@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "status": "online",
-  "api_origin": "https://works-olympics-through-safe.trycloudflare.com",
-  "updated_at": "2026-12-18T14:48:23Z",
-  "last_seen_at": "2026-12-18T14:48:23Z"
+  "status": "offline",
+  "api_origin": null,
+  "updated_at": "2026-12-20T05:38:13Z",
+  "last_seen_at": "2026-12-20T05:38:00Z"
 }
