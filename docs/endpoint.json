@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "status": "offline",
-  "api_origin": null,
-  "updated_at": "2026-12-20T05:38:13Z",
-  "last_seen_at": "2026-12-20T05:38:00Z"
+  "status": "online",
+  "api_origin": "https://elder-reasoning-register-physiology.trycloudflare.com",
+  "updated_at": "2026-12-20T05:39:30Z",
+  "last_seen_at": "2026-12-20T05:39:30Z"
 }
