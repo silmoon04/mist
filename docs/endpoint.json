@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "status": "online",
-  "api_origin": "https://bestsellers-itself-sys-antiques.trycloudflare.com",
-  "updated_at": "2026-12-22T11:28:55Z",
-  "last_seen_at": "2026-12-22T11:28:55Z"
+  "status": "offline",
+  "api_origin": null,
+  "updated_at": "2026-12-23T02:04:04Z",
+  "last_seen_at": "2026-12-23T02:03:59Z"
 }
