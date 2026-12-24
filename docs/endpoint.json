@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "status": "offline",
-  "api_origin": null,
-  "updated_at": "2026-12-24T12:01:29Z",
-  "last_seen_at": null
+  "status": "online",
+  "api_origin": "https://holding-modelling-earn-mins.trycloudflare.com",
+  "updated_at": "2026-12-24T12:02:46Z",
+  "last_seen_at": "2026-12-24T12:02:46Z"
 }
