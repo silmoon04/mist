@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "status": "online",
-  "api_origin": "https://kijiji-ongoing-fellow-demand.trycloudflare.com",
-  "updated_at": "2026-12-24T13:25:30Z",
-  "last_seen_at": "2026-12-24T13:25:29Z"
+  "status": "offline",
+  "api_origin": null,
+  "updated_at": "2026-12-24T20:01:54Z",
+  "last_seen_at": "2026-12-24T20:01:51Z"
 }
