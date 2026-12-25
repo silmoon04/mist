@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "status": "online",
-  "api_origin": "https://vegetables-msg-stick-aurora.trycloudflare.com",
-  "updated_at": "2026-12-25T00:20:40Z",
-  "last_seen_at": "2026-12-25T00:20:40Z"
+  "status": "offline",
+  "api_origin": null,
+  "updated_at": "2026-12-25T13:02:16Z",
+  "last_seen_at": null
 }
