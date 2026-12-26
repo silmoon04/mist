@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "status": "offline",
-  "api_origin": null,
-  "updated_at": "2026-12-26T21:12:10Z",
-  "last_seen_at": "2026-12-26T21:11:57Z"
+  "status": "online",
+  "api_origin": "https://focuses-bay-industries-highways.trycloudflare.com",
+  "updated_at": "2026-12-26T21:15:29Z",
+  "last_seen_at": "2026-12-26T21:15:29Z"
 }
